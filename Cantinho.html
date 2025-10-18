@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Cantinho da FOX e do SKY 💞</title>
+<style>
+  /* ===== Estilos Gerais ===== */
+  :root{
+    --bg1:#ff9a9e; --bg2:#fad0c4; --bg3:#fbc2eb; --bg4:#a18cd1;
+  }
+  html,body{height:100%;margin:0;font-family:Segoe UI, Roboto, Arial, sans-serif;background:linear-gradient(-45deg,var(--bg1),var(--bg2),var(--bg3),var(--bg4));background-size:400% 400%;animation:grad 15s ease infinite;color:#fff}
+  @keyframes grad{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+  .container{max-width:980px;margin:0 auto;padding:18px}
+  h1{text-align:center;margin-top:10px;font-size:2rem}
+  /* ===== Common card ===== */
+  .card{background:rgba(255,255,255,0.06);border-radius:16px;padding:18px;box-shadow:0 6px 20px rgba(0,0,0,0.15);backdrop-filter: blur(4px);margin:18px 0}
+  .center{display:flex;align-items:center;justify-content:center;flex-direction:column}
+  button{cursor:pointer;border:none;padding:12px 18px;border-radius:10px;font-size:1rem}
+  /* ===== Tela Inicial ===== */
+  #tela-inicial{height:72vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+  #tela-inicial button{margin:10px}
+  #sim{background:#ff6b81;color:#fff}
+  #nao{background:#6c5ce7;color:#fff}
+  /* ===== Quiz ===== */
+  #quiz{display:none;padding:10px}
+  .pergunta-card{width:100%;max-width:720px}
+  .pergunta-text{font-size:1.2rem;margin-bottom:12px}
+  .opcoes{display:flex;flex-direction:column;gap:10px}
+  .opcao{background:rgba(0,0,0,0.12);padding:12px;border-radius:10px;display:flex;align-items:center;gap:10px}
+  .opcao input{transform:scale(1.1)}
+  #checar{background:#ffa502;color:#111;margin-top:12px}
+  #checar:disabled{opacity:0.6;cursor:not-allowed}
+  #proxima{background:#2ed573;color:#111;margin-top:12px;display:none}
+  #feedback{margin-top:12px;font-weight:700;min-height:26px}
+  /* ===== Última Página ===== */
+  #ultima-pagina{display:none;padding:10px;text-align:center}
+  #coracao{font-size:3rem;cursor:pointer;transition:transform .25s}
+  #coracao:active{transform:scale(.95)}
+  #contador{font-size:1.1rem;margin:14px 0}
+  .galeria{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+  .galeria img{width:140px;height:140px;object-fit:cover;border-radius:12px;cursor:pointer;transition:transform .2s}
+  .galeria img:hover{transform:scale(1.05)}
+  #mensagem{margin:18px auto;padding:12px;max-width:720px;font-size:1.1rem;background:rgba(0,0,0,0.08);border-radius:10px;color:#fff}
+  /* responsivo */
+  @media(max-width:520px){
+    .galeria img{width:110px;height:110px}
+    h1{font-size:1.6rem}
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Cantinho da FOX e do SKY 💞</h1>
+
+  <!-- TELA INICIAL -->
+  <div id="tela-inicial" class="card center">
+    <h2>Quer prosseguir?</h2>
+    <div>
+      <button id="sim">Sim 💖</button>
+      <button id="nao">Não 😢</button>
+    </div>
+    <small style="opacity:.9;margin-top:10px">Toque em "Sim" pra começar o quiz.</small>
+  </div>
+
+  <!-- QUIZ INTERATIVO -->
+  <div id="quiz" class="center">
+    <div class="pergunta-card card">
+      <div id="pergunta-num" style="text-align:right;opacity:.9">Pergunta 1 / 3</div>
+      <div class="pergunta-text" id="pergunta-text">Aqui vai a pergunta</div>
+
+      <div class="opcoes" id="opcoes-container">
+        <!-- Opções serão geradas pelo JavaScript -->
+      </div>
+
+      <div id="feedback" aria-live="polite"></div>
+
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button id="checar">Checar resposta</button>
+        <button id="proxima">Próxima 💖</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ÚLTIMA PÁGINA: contador, mensagem e galeria -->
+  <div id="ultima-pagina" class="card center">
+    <h2>Nosso Amor 💘</h2>
+    <div id="coracao">❤️</div>
+
+    <div id="contador">Tempo juntos: <span id="anos">0</span> anos, <span id="meses">0</span> meses, <span id="dias">0</span> dias, <span id="horas">0</span>h <span id="minutos">0</span>m <span id="segundos">0</span>s</div>
+
+    <!-- === Aqui você coloca seu texto especial (edite abaixo) === -->
+    <div id="mensagem">Você é o amor da minha vida é isso é inegável.
+Eu já cheguei a pensar em milhares de possibilidades, já pensei até que vc merece ficar com alguém que sua família apoie e alguém que seja melhor, mas eu simplesmente não ia conseguir viver o resto da minha vida sabendo que eu deixei o amor da minha vida ir embora.
+Eu não sei se vc ainda sonha comigo, se ainda idealiza tudo que planejamos mas pode ter certeza que eu idealizo tudo isso e ainda te quero do meu lado pra sempre.
+Seu abraço se tornou meu refúgio, seu sorriso me faz tocar o céu, seu cheiro me trás uma sensação única e incrível.
+Você pode pensar assim “ Nossa mas existem tantas pessoas no mundo e ele fica no meu pé”. Eu até tentaria te explicar mas vc não ia entender EU AMO VOCÊ de uma forma que é impossível descrever com palavras o tanto que vc me faz feliz não cabem nem em milhões de livros.
+Você é a pessoa mais importante da minha vida e eu espero do fundo coração que possamos voltar e voltarmos mais fortes que nunca!!
+Eu quero te ver feliz e bem.
+Mas seria muito melhor se fosse comigo né? 🙃
+EU AMO VOCÊ 🤍🤍🤍</div>
+
+    <h3 style="margin-top:12px">Galeria de Fotos</h3>
+    <div class="galeria" id="galeria">
+      <!-- Substitua os src abaixo pelos links das suas fotos. -->
+      <img src="https://i.postimg.cc/QtCcyqpL/1000149661.jpg" alt="Foto 1">
+      <img src="https://i.postimg.cc/pTrK6BDb/1000145626.jpg" alt="Foto 2">
+      <img src="https://i.postimg.cc/Tw1n4cns/1000114733.jpg" alt="Foto 3">
+    </div>
+  </div>
+</div>
+
+<!-- MÚSICA (troque o src para o link direto da sua música) -->
+<!-- IMPORTANTE: Alguns navegadores bloqueiam autoplay em mobile. Se bloquear, a música pode precisar de um toque para começar. -->
+<audio id="musica" src="https://www.dropbox.com/s/3f5abc12345/dona-do-meu-pensamento.mp3?dl=1" autoplay loop></audio>
+
+<script>
+/* ===========================================
+   >>>>>  AREA FACIL DE EDITAR AS PERGUNTAS <<<<
+   Cada item tem:
+     question: texto da pergunta
+     options: array de 3 strings (opções visíveis)
+     answer: índice (0,1 ou 2) da opção correta
+   Edite/adicione/remova perguntas aqui.
+   =========================================== */
+const QUESTIONS = [
+  {
+    question: "1) Onde eu falei que vai ser nossa lua de mel?",
+    options: ["Las Vegas", "Paris", "Rio de Janeiro"],
+    answer: 1
+  },
+  {
+    question: "2) Que filme assistimos em call?",
+    options: ["Barbie Escola de Princesas", "Karatê Kid", "Através da minha janela"],
+    answer: 2
+  },
+  {
+    question: "3) Quem disse 'eu te amo' primeiro?",
+    options: ["SKY", "FOX", "Nenhum dos dois ainda"],
+    answer: 1
+  }
+];
+/* ========== FIM DA ÁREA DE EDIÇÃO ========== */
+
+/* ----- Elementos ----- */
+const telaInicial = document.getElementById('tela-inicial');
+const simBtn = document.getElementById('sim');
+const naoBtn = document.getElementById('nao');
+const quiz = document.getElementById('quiz');
+const perguntaText = document.getElementById('pergunta-text');
+const opcoesContainer = document.getElementById('opcoes-container');
+const checarBtn = document.getElementById('checar');
+const proximaBtn = document.getElementById('proxima');
+const feedback = document.getElementById('feedback');
+const perguntaNum = document.getElementById('pergunta-num');
+const ultimaPagina = document.getElementById('ultima-pagina');
+const coracao = document.getElementById('coracao');
+const galeria = document.getElementById('galeria');
+const mensagemDiv = document.getElementById('mensagem');
+
+/* ----- Estado ----- */
+let currentIndex = 0;
+let selectedOption = null;
+let corretou = false;
+
+/* ----- Inicialização ----- */
+simBtn.addEventListener('click', ()=> {
+  telaInicial.style.display = 'none';
+  startQuiz();
+});
+naoBtn.addEventListener('click', ()=> alert('Que pena 😢 Mas você ainda pode voltar depois!'));
+
+function startQuiz(){
+  quiz.style.display = 'flex';
+  currentIndex = 0;
+  showQuestion(currentIndex);
+}
+
+function showQuestion(index){
+  const q = QUESTIONS[index];
+  perguntaNum.textContent = `Pergunta ${index+1} / ${QUESTIONS.length}`;
+  perguntaText.textContent = q.question;
+  // limpar opções
+  opcoesContainer.innerHTML = '';
+  feedback.textContent = '';
+  corretou = false;
+  selectedOption = null;
+  proximaBtn.style.display = 'none';
+  checarBtn.disabled = false;
+  // gerar opções (radio)
+  q.options.forEach((opt, i)=>{
+    const label = document.createElement('label');
+    label.className = 'opcao';
+    label.innerHTML = `<input type="radio" name="opcao" value="${i}" /> <span style="flex:1">${opt}</span>`;
+    opcoesContainer.appendChild(label);
+    label.querySelector('input').addEventListener('change', ()=>{
+      selectedOption = parseInt(label.querySelector('input').value,10);
+      feedback.textContent = '';
+    });
+  });
+}
+
+/* ----- Checar resposta ----- */
+checarBtn.addEventListener('click', ()=>{
+  if(selectedOption === null){
+    feedback.textContent = 'Escolha uma opção antes de checar.';
+    return;
+  }
+  const q = QUESTIONS[currentIndex];
+  if(selectedOption === q.answer){
+    feedback.textContent = 'Acertou 💖';
+    corretou = true;
+    proximaBtn.style.display = 'inline-block';
+    checarBtn.disabled = true;
+  } else {
+    feedback.textContent = 'Errou 😢 Tenta de novo!';
+    corretou = false;
+    // permite tentar de novo (não avança)
+  }
+});
+
+/* ----- Próxima ----- */
+proximaBtn.addEventListener('click', ()=>{
+  currentIndex++;
+  if(currentIndex < QUESTIONS.length){
+    showQuestion(currentIndex);
+  } else {
+    // terminou o quiz -> ir pra última página
+    quiz.style.display = 'none';
+    showLastPage();
+  }
+});
+
+/* ----- Última página / contador / coracao ----- */
+function showLastPage(){
+  ultimaPagina.style.display = 'block';
+  // iniciar contador imediatamente
+  atualizarContador();
+  setInterval(atualizarContador, 1000);
+}
+
+/* contador baseado em 27/09/2024 00:00:00 */
+const dataInicio = new Date('2024-09-27T00:00:00');
+
+function atualizarContador(){
+  const agora = new Date();
+  let diff = agora - dataInicio;
+  const segundos = Math.floor(diff/1000)%60;
+  const minutos = Math.floor(diff/(1000*60))%60;
+  const horas = Math.floor(diff/(1000*60*60))%24;
+  const diasTotais = Math.floor(diff/(1000*60*60*24));
+  const anos = Math.floor(diasTotais/365);
+  const meses = Math.floor((diasTotais%365)/30);
+  const dias = (diasTotais%365)%30;
+  document.getElementById('anos').textContent = anos;
+  document.getElementById('meses').textContent = meses;
+  document.getElementById('dias').textContent = dias;
+  document.getElementById('horas').textContent = horas;
+  document.getElementById('minutos').textContent = minutos;
+  document.getElementById('segundos').textContent = segundos;
+}
+
+/* coracao interativo */
+coracao.addEventListener('click', ()=> {
+  // efeito rápido
+  coracao.style.transform = 'scale(1.15)';
+  setTimeout(()=>coracao.style.transform = '',180);
+  const old = mensagemDiv.textContent;
+  mensagemDiv.textContent = '❤️ Te amo! ❤️';
+  setTimeout(()=>mensagemDiv.textContent = old,1200);
+});
+
+/* ====== DICAS SOBRE EDIÇÃO ======
+ - Para editar perguntas: altere o array QUESTIONS no topo.
+   Cada objeto tem: question, options (3 itens), answer (índice 0/1/2).
+ - Para trocar as imagens da galeria: edite os <img src="..."> dentro da <div id="galeria"> no HTML.
+ - Para trocar a mensagem: edite o conteúdo do <div id="mensagem">.
+ - Para trocar a música: troque o src do <audio id="musica">. Use link direto (mp3 host).
+================================= */
+
+</script>
+</body>
+</html>
